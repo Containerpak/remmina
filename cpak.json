@@ -4,7 +4,7 @@
   "name": "Remmina",
   "description": "Connect to remote desktops over RDP, VNC and SSH.",
   "version": "1.4.43",
-  "image": "ghcr.io/containerpak/remmina@sha256:d0bd1a712216b19aa2b6d6cf47a573c10d0c7d7923b3d8fa57d08e60e7df3eec",
+  "image": "ghcr.io/containerpak/remmina@sha256:0f02381fe0177f5478b4785a8c7b28590b7a825b421eaaf88679ff61344e7954",
   "binaries": [
     "/usr/bin/remmina"
   ],
